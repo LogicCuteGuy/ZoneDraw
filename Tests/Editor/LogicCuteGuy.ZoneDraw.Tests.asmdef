@@ -1,0 +1,9 @@
+{
+    "name": "LogicCuteGuy.ZoneDraw.Tests",
+    "references": ["UnityEngine.TestRunner", "UnityEditor.TestRunner", "LogicCuteGuy.ZoneDraw"],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS", "VRC_SDK_VRCSDK3"]
+}

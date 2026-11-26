@@ -1,0 +1,30 @@
+{
+  "name": "com.logiccuteguy.zonedraw",
+  "displayName": "ZoneDraw - Click-to-Draw Zones & Barriers",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Click points in the Scene view to draw invisible barrier walls or trigger zone volumes. Bakes to plain BoxColliders / convex MeshColliders; the authoring component is editor-only and stripped from builds.",
+  "keywords": [
+    "zone",
+    "barrier",
+    "collider",
+    "trigger",
+    "editor",
+    "vrchat"
+  ],
+  "author": {
+    "name": "LogicCuteGuy",
+    "url": "https://github.com/LogicCuteGuy"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "vpmDependencies": {
+    "com.vrchat.worlds": "3.x.x >=3.10.5"
+  },
+  "documentationUrl": "https://docs.logiccuteguy.com/unity-vrc/zonedraw/intro",
+  "licensesUrl": "https://github.com/LogicCuteGuy/ZoneDraw/blob/main/LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LogicCuteGuy/ZoneDraw.git"
+  }
+}

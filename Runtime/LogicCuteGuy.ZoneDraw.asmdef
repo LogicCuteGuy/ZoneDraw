@@ -1,0 +1,7 @@
+{
+    "name": "LogicCuteGuy.ZoneDraw",
+    "rootNamespace": "LogicCuteGuy.ZoneDraw",
+    "references": ["VRC.SDKBase"],
+    "autoReferenced": true,
+    "defineConstraints": ["VRC_SDK_VRCSDK3"]
+}

@@ -1,0 +1,7 @@
+{
+    "name": "LogicCuteGuy.ZoneDraw.Udon",
+    "rootNamespace": "LogicCuteGuy.ZoneDraw",
+    "references": ["UdonSharp.Runtime", "VRC.Udon", "VRC.SDKBase", "VRC.SDK3"],
+    "autoReferenced": true,
+    "defineConstraints": ["VRC_SDK_VRCSDK3"]
+}
